@@ -1,0 +1,10 @@
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\bin\Debug\ejercicioPeliculas.exe.config
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\bin\Debug\ejercicioPeliculas.exe
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\bin\Debug\ejercicioPeliculas.pdb
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\obj\Debug\ejercicioPeliculas.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\obj\Debug\ejercicioPeliculas.Form1.resources
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\obj\Debug\ejercicioPeliculas.Properties.Resources.resources
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\obj\Debug\ejercicioPeliculas.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\obj\Debug\ejercicioPeliculas.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\obj\Debug\ejercicioPeliculas.exe
+C:\Users\User\Desktop\Nueva carpeta\ejercicioPeliculas\ejercicioPeliculas\obj\Debug\ejercicioPeliculas.pdb

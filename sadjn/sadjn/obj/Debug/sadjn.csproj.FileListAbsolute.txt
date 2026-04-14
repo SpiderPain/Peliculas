@@ -1,0 +1,10 @@
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\bin\Debug\sadjn.exe.config
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\bin\Debug\sadjn.exe
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\bin\Debug\sadjn.pdb
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\obj\Debug\sadjn.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\obj\Debug\sadjn.Form1.resources
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\obj\Debug\sadjn.Properties.Resources.resources
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\obj\Debug\sadjn.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\obj\Debug\sadjn.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\obj\Debug\sadjn.exe
+C:\Users\User\Desktop\Nueva carpeta\sadjn\sadjn\obj\Debug\sadjn.pdb
